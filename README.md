@@ -55,6 +55,7 @@ before you build one.
 ├── bom/
 │   └── Bill_of_Materials.xlsx    structured BOM + costed BOM with suppliers
 └── docs/
+    ├── Assembly_Guide.pdf                    ballooned section view, item list, build order
     ├── Concept_Report.docx                   function structure, morphology, concept selection
     ├── Feasibility_Report.docx               procurement, manufacturability, budget, risks
     ├── 6000N_Press_Structural_Analysis.docx  load paths and safety factors
@@ -90,7 +91,9 @@ So if you do not have SpaceClaim, which is expensive proprietary software, start
    Vietnamese, November 2026 — treat them as a guide, not a quote.
 3. Send `cad/drawings/` to a machine shop for the made parts, and order the purchased parts
    from the Costed BOM.
-4. Check `docs/6000N_Press_Structural_Analysis.docx` before changing any load-bearing part.
+4. Build it with `docs/Assembly_Guide.pdf`. The ballooned Section A-A drawing on page 1
+   and its item list are the reference for every step.
+5. Check `docs/6000N_Press_Structural_Analysis.docx` before changing any load-bearing part.
 
 ## Making the parts
 
@@ -128,7 +131,7 @@ Known gaps, stated plainly so nobody builds on an assumption we have not tested:
 
 Being prepared, listed so you know they are missing rather than overlooked:
 
-- Assembly guide and user guide
+- User guide (operation, cleaning, maintenance)
 - Control circuit diagram
 - DXF exports of the flat parts
 - Native SpaceClaim assembly file (the part models are included; the assembly is not)
