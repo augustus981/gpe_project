@@ -54,8 +54,11 @@ before you build one.
 │   └── drawings/                 dimensioned 2D drawings, PDF
 ├── bom/
 │   └── Bill_of_Materials.xlsx    structured BOM + costed BOM with suppliers
+├── electrical/
+│   └── Control_Circuit.png       24 V reversing circuit and safety interlock
 └── docs/
     ├── Assembly_Guide.pdf                    ballooned section view, item list, build order
+    ├── User_Guide.md                         operation, cleaning, maintenance, safety
     ├── Concept_Report.docx                   function structure, morphology, concept selection
     ├── Feasibility_Report.docx               procurement, manufacturability, budget, risks
     ├── 6000N_Press_Structural_Analysis.docx  load paths and safety factors
@@ -93,7 +96,9 @@ So if you do not have SpaceClaim, which is expensive proprietary software, start
    from the Costed BOM.
 4. Build it with `docs/Assembly_Guide.pdf`. The ballooned Section A-A drawing on page 1
    and its item list are the reference for every step.
-5. Check `docs/6000N_Press_Structural_Analysis.docx` before changing any load-bearing part.
+5. Operate it with `docs/User_Guide.md`. **Read the safety section before switching it on.**
+6. Wire it from `electrical/Control_Circuit.png`.
+7. Check `docs/6000N_Press_Structural_Analysis.docx` before changing any load-bearing part.
 
 ## Making the parts
 
@@ -126,16 +131,6 @@ Known gaps, stated plainly so nobody builds on an assumption we have not tested:
   favourably. Measure it on the built frame.
 - **No drying stage.** The press removes free water only. Briquettes must be air-dried
   before burning.
-
-## Not yet in this repository
-
-Being prepared, listed so you know they are missing rather than overlooked:
-
-- User guide (operation, cleaning, maintenance)
-- Control circuit diagram
-- DXF exports of the flat parts
-- Native SpaceClaim assembly file (the part models are included; the assembly is not)
-- Drawings for the mould halves, mould base and filter plate
 
 ## Licence
 
