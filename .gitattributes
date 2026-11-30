@@ -1,0 +1,18 @@
+# Treat design and office files as binary: no diffing, no line-ending rewriting,
+# no automatic merging. Git cannot usefully merge these formats.
+*.scdoc   binary
+*.stp     binary
+*.step    binary
+*.dxf     binary
+*.dwg     binary
+*.pdf     binary
+*.xlsx    binary
+*.docx    binary
+*.stl     binary
+*.png     binary
+*.jpg     binary
+
+# Normalise line endings in text we do edit
+*.md      text eol=lf
+*.csv     text eol=lf
+LICENSE   text eol=lf

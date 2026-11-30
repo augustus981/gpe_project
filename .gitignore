@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Office lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# CAD backups and temporary files
+*.scdoc.bak
+*.bak
+*.tmp
