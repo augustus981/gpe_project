@@ -49,7 +49,8 @@ before you build one.
 ├── README.md                     this file
 ├── LICENSE                       CERN-OHL-S-2.0, full text
 ├── cad/
-│   ├── step/                     .stp — 3D geometry, incl. Final_Assembly.stp
+│   ├── native/                   .scdoc — ANSYS SpaceClaim source models
+│   ├── step/                     .stp — neutral 3D geometry, incl. Final_Assembly.stp
 │   └── drawings/                 dimensioned 2D drawings, PDF
 ├── bom/
 │   └── Bill_of_Materials.xlsx    structured BOM + costed BOM with suppliers
@@ -62,21 +63,22 @@ before you build one.
 
 ### On the CAD format
 
-The machine was modelled in **ANSYS SpaceClaim**. This repository publishes the geometry
-as **STEP (`.stp`)** rather than as SpaceClaim's native `.scdoc`, which is a deliberate
-choice worth explaining.
+The machine was modelled in **ANSYS SpaceClaim**, and this repository publishes the design
+in both formats:
+
+- `cad/native/` — the SpaceClaim `.scdoc` source models, the format the design was authored in.
+- `cad/step/` — STEP exports, readable by any CAD system.
 
 SpaceClaim is a *direct* modeller: there is no feature tree and no parametric history.
-Geometry is edited by pushing and pulling faces on the solid itself. That means a STEP
-file carries essentially the whole design — importing `cad/step/` into Fusion, Onshape,
-FreeCAD or any other direct modeller leaves you able to edit it very nearly as freely as
-we can. With a history-based CAD system such as SolidWorks or Inventor, exporting to STEP
-would throw away the design intent; here it does not.
+Geometry is edited by pushing and pulling faces on the solid itself. One practical
+consequence is that the STEP files carry essentially the whole design — importing
+`cad/step/` into Fusion, Onshape, FreeCAD or any other direct modeller leaves you able to
+edit the geometry very nearly as freely as we can in SpaceClaim. With a history-based CAD
+system such as SolidWorks or Inventor, exporting to STEP would discard the design intent;
+here it does not.
 
-SpaceClaim is also expensive proprietary software that most people reading this will not
-have, so a native-only release would be less useful to a reader, not more.
-
-The native files exist and can be published on request.
+So if you do not have SpaceClaim, which is expensive proprietary software, start from
+`cad/step/`. You are not working with a second-class copy.
 
 ## How to start
 
@@ -129,7 +131,7 @@ Being prepared, listed so you know they are missing rather than overlooked:
 - Assembly guide and user guide
 - Control circuit diagram
 - DXF exports of the flat parts
-- Native SpaceClaim (`.scdoc`) files — see [On the CAD format](#on-the-cad-format)
+- Native SpaceClaim assembly file (the part models are included; the assembly is not)
 - Drawings for the mould halves, mould base and filter plate
 
 ## Licence
