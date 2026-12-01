@@ -51,7 +51,8 @@ before you build one.
 ├── cad/
 │   ├── native/                   .scdoc — ANSYS SpaceClaim source models
 │   ├── step/                     .stp — neutral 3D geometry, incl. Final_Assembly.stp
-│   └── drawings/                 dimensioned 2D drawings, PDF
+│   ├── drawings/                 dimensioned 2D drawings, PDF
+│   └── dxf/                      same drawings as DXF, for CAM
 ├── bom/
 │   └── Bill_of_Materials.xlsx    structured BOM + costed BOM with suppliers
 ├── electrical/
@@ -93,7 +94,8 @@ So if you do not have SpaceClaim, which is expensive proprietary software, start
    **Costed BOM** sheet carries prices, suppliers, part numbers and materials. Prices are
    Vietnamese, November 2026 — treat them as a guide, not a quote.
 3. Send `cad/drawings/` to a machine shop for the made parts, and order the purchased parts
-   from the Costed BOM.
+   from the Costed BOM. `cad/dxf/` holds the same drawings as DXF if the shop wants to pull
+   geometry straight into CAM — check the scale on import, DXF carries no units.
 4. Build it with `docs/Assembly_Guide.pdf`. The ballooned Section A-A drawing on page 1
    and its item list are the reference for every step.
 5. Operate it with `docs/User_Guide.md`. **Read the safety section before switching it on.**
